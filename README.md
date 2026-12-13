@@ -12,7 +12,7 @@ An interactive, Bengaluru-inspired urban digital twin for visualizing a conceptu
 ## Run locally
 
 ```bash
-git clone https://github.com/<your-account>/bengaluru-flood-observatory.git
+git clone https://github.com/sanchittttttt/bengaluru-flood-observatory.git
 cd bengaluru-flood-observatory
 npm install
 npm run dev
